@@ -1,6 +1,6 @@
 # Outing for Android
 
-[Download the latest APK](https://outing-woad.vercel.app/download) or [browse all releases](https://github.com/root-Manas/Outing-releases/releases).
+[Download the latest APK](https://getouting.vercel.app/download) or [browse all releases](https://github.com/root-Manas/Outing-releases/releases).
 
 Outing helps you find and organize outings nearby. Stable downloads use the filename `Outing-X.Y.Z.apk`. Future versions update in place when installed over a version signed with the same certificate.
 
